@@ -1,0 +1,21 @@
+{
+  "name": "canvas-compress",
+  "version": "1.0.0",
+  "description": "Using <canvas> for data compression, inspired by Jacob Strieb (https://jstrieb.github.io/posts/canvas-compress/)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node src/test.js",
+    "demo": "node src/demo.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.30.2",
+  "dependencies": {
+    "skia-canvas": "^3.0.8"
+  }
+}
